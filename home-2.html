@@ -393,14 +393,16 @@
             and sommelier vintage pairings taught at our hearth counter.</p>
 
           <div class="mt-6 flex flex-wrap items-center justify-center gap-2">
+            <button data-tab-btn="all"
+              class="active px-4 py-2 text-xs font-semibold rounded-xl border bg-[#D45B3A] text-white border-[#D45B3A] dark:bg-amber-500 dark:text-stone-950 transition-all">All Masterclasses</button>
             <button data-tab-btn="technique"
-              class="active px-4 py-2 text-xs font-semibold rounded-xl border bg-[#D45B3A] text-white border-[#D45B3A] dark:bg-amber-500 dark:text-stone-950">Techniques
+              class="px-4 py-2 text-xs font-semibold rounded-xl border bg-white border-[#E0D5C5] text-stone-700 dark:bg-[#181614] dark:border-[#312B26] dark:text-stone-300 transition-all">Techniques
               & Science</button>
             <button data-tab-btn="equipment"
-              class="px-4 py-2 text-xs font-semibold rounded-xl border bg-white border-[#E0D5C5] text-stone-700 dark:bg-[#181614] dark:border-[#312B26] dark:text-stone-300">Specialized
+              class="px-4 py-2 text-xs font-semibold rounded-xl border bg-white border-[#E0D5C5] text-stone-700 dark:bg-[#181614] dark:border-[#312B26] dark:text-stone-300 transition-all">Specialized
               Equipment</button>
             <button data-tab-btn="pairing"
-              class="px-4 py-2 text-xs font-semibold rounded-xl border bg-white border-[#E0D5C5] text-stone-700 dark:bg-[#181614] dark:border-[#312B26] dark:text-stone-300">Sommelier
+              class="px-4 py-2 text-xs font-semibold rounded-xl border bg-white border-[#E0D5C5] text-stone-700 dark:bg-[#181614] dark:border-[#312B26] dark:text-stone-300 transition-all">Sommelier
               Pairings</button>
           </div>
         </div>
@@ -420,95 +422,140 @@
 
           <!-- Technique Items -->
           <div data-tab-content="technique"
-            class="p-6 rounded-2xl border space-y-4 bg-white border-[#E8DFD3] dark:bg-[#1C1A17] dark:border-[#332C26]">
-            <div
-              class="w-12 h-12 rounded-xl bg-orange-500/15 text-[#D45B3A] dark:text-orange-400 flex items-center justify-center text-xl">
-              🥩</div>
-            <h3 class="text-base font-bold text-stone-900 dark:text-stone-100">Maillard Caramelization</h3>
-            <p class="text-sm font-medium text-stone-700 dark:text-stone-300 leading-relaxed">Understanding amino acid &
-              sugar breakdowns at high temperatures for deep crust savory glazes.</p>
+            class="group rounded-2xl border bg-white border-[#E8DFD3] dark:bg-[#1C1A17] dark:border-[#332C26] overflow-hidden flex flex-col transition-all duration-300 hover:shadow-xl hover:-translate-y-1 hover:border-[#D45B3A]/40 dark:hover:border-amber-500/40">
+            <div class="relative w-full aspect-[16/10] shrink-0 overflow-hidden bg-stone-100 dark:bg-stone-900">
+              <img src="assets/images/Home2/Maillard Caramelization.jfif" alt="Maillard Caramelization" class="w-full h-full object-cover object-center transition-transform duration-500 group-hover:scale-105" loading="lazy" />
+              <div class="absolute inset-0 bg-gradient-to-t from-black/50 via-transparent to-transparent opacity-60 group-hover:opacity-40 transition-opacity"></div>
+              <span class="absolute top-3 right-3 px-2.5 py-1 text-[10px] font-bold uppercase tracking-wider rounded-lg bg-black/60 backdrop-blur-md text-amber-300 border border-white/10">
+                Technique
+              </span>
+            </div>
+            <div class="p-6 flex flex-col space-y-2">
+              <h3 class="text-base font-bold text-stone-900 dark:text-stone-100 group-hover:text-[#D45B3A] dark:group-hover:text-amber-400 transition-colors">Maillard Caramelization</h3>
+              <p class="text-xs sm:text-sm font-medium text-stone-600 dark:text-stone-300 leading-relaxed">Understanding amino acid & sugar breakdowns at high temperatures for deep crust savory glazes.</p>
+            </div>
           </div>
 
           <div data-tab-content="technique"
-            class="p-6 rounded-2xl border space-y-4 bg-white border-[#E8DFD3] dark:bg-[#1C1A17] dark:border-[#332C26]">
-            <div
-              class="w-12 h-12 rounded-xl bg-amber-500/15 text-amber-600 dark:text-amber-400 flex items-center justify-center text-xl">
-              🧈</div>
-            <h3 class="text-base font-bold text-stone-900 dark:text-stone-100">Lipid Emulsifications</h3>
-            <p class="text-sm font-medium text-stone-700 dark:text-stone-300 leading-relaxed">Bonding butterfat
-              molecules with acidic reductions for velvet hollandaise and pan sauces.</p>
+            class="group rounded-2xl border bg-white border-[#E8DFD3] dark:bg-[#1C1A17] dark:border-[#332C26] overflow-hidden flex flex-col transition-all duration-300 hover:shadow-xl hover:-translate-y-1 hover:border-[#D45B3A]/40 dark:hover:border-amber-500/40">
+            <div class="relative w-full aspect-[16/10] shrink-0 overflow-hidden bg-stone-100 dark:bg-stone-900">
+              <img src="assets/images/Home2/Lipid Emulsifications.jfif" alt="Lipid Emulsifications" class="w-full h-full object-cover object-center transition-transform duration-500 group-hover:scale-105" loading="lazy" />
+              <div class="absolute inset-0 bg-gradient-to-t from-black/50 via-transparent to-transparent opacity-60 group-hover:opacity-40 transition-opacity"></div>
+              <span class="absolute top-3 right-3 px-2.5 py-1 text-[10px] font-bold uppercase tracking-wider rounded-lg bg-black/60 backdrop-blur-md text-amber-300 border border-white/10">
+                Technique
+              </span>
+            </div>
+            <div class="p-6 flex flex-col space-y-2">
+              <h3 class="text-base font-bold text-stone-900 dark:text-stone-100 group-hover:text-[#D45B3A] dark:group-hover:text-amber-400 transition-colors">Lipid Emulsifications</h3>
+              <p class="text-xs sm:text-sm font-medium text-stone-600 dark:text-stone-300 leading-relaxed">Bonding butterfat molecules with acidic reductions for velvet hollandaise and pan sauces.</p>
+            </div>
           </div>
 
           <div data-tab-content="technique"
-            class="p-6 rounded-2xl border space-y-4 bg-white border-[#E8DFD3] dark:bg-[#1C1A17] dark:border-[#332C26]">
-            <div
-              class="w-12 h-12 rounded-xl bg-emerald-500/15 text-emerald-600 dark:text-emerald-400 flex items-center justify-center text-xl">
-              🧪</div>
-            <h3 class="text-base font-bold text-stone-900 dark:text-stone-100">Spherification & Textures</h3>
-            <p class="text-sm font-medium text-stone-700 dark:text-stone-300 leading-relaxed">Direct sodium alginate
-              calcium chloride baths to produce bursting citrus pearls and herb caviar.</p>
+            class="group rounded-2xl border bg-white border-[#E8DFD3] dark:bg-[#1C1A17] dark:border-[#332C26] overflow-hidden flex flex-col transition-all duration-300 hover:shadow-xl hover:-translate-y-1 hover:border-[#D45B3A]/40 dark:hover:border-amber-500/40">
+            <div class="relative w-full aspect-[16/10] shrink-0 overflow-hidden bg-stone-100 dark:bg-stone-900">
+              <img src="assets/images/Home2/Spherification & Textures.jfif" alt="Spherification & Textures" class="w-full h-full object-cover object-center transition-transform duration-500 group-hover:scale-105" loading="lazy" />
+              <div class="absolute inset-0 bg-gradient-to-t from-black/50 via-transparent to-transparent opacity-60 group-hover:opacity-40 transition-opacity"></div>
+              <span class="absolute top-3 right-3 px-2.5 py-1 text-[10px] font-bold uppercase tracking-wider rounded-lg bg-black/60 backdrop-blur-md text-amber-300 border border-white/10">
+                Technique
+              </span>
+            </div>
+            <div class="p-6 flex flex-col space-y-2">
+              <h3 class="text-base font-bold text-stone-900 dark:text-stone-100 group-hover:text-[#D45B3A] dark:group-hover:text-amber-400 transition-colors">Spherification & Textures</h3>
+              <p class="text-xs sm:text-sm font-medium text-stone-600 dark:text-stone-300 leading-relaxed">Direct sodium alginate calcium chloride baths to produce bursting citrus pearls and herb caviar.</p>
+            </div>
           </div>
 
           <!-- Equipment Items -->
           <div data-tab-content="equipment"
-            class="p-6 rounded-2xl border space-y-4 bg-white border-[#E8DFD3] dark:bg-[#1C1A17] dark:border-[#332C26]">
-            <div
-              class="w-12 h-12 rounded-xl bg-amber-500/15 text-amber-600 dark:text-amber-400 flex items-center justify-center text-xl">
-              🔥</div>
-            <h3 class="text-base font-bold text-stone-900 dark:text-stone-100">Binchotan White Charcoal</h3>
-            <p class="text-sm font-medium text-stone-700 dark:text-stone-300 leading-relaxed">Smokeless Japanese oak
-              charcoal reaching 1000°C for instantaneous infrared meat tataki searing.</p>
+            class="group rounded-2xl border bg-white border-[#E8DFD3] dark:bg-[#1C1A17] dark:border-[#332C26] overflow-hidden flex flex-col transition-all duration-300 hover:shadow-xl hover:-translate-y-1 hover:border-[#D45B3A]/40 dark:hover:border-amber-500/40">
+            <div class="relative w-full aspect-[16/10] shrink-0 overflow-hidden bg-stone-100 dark:bg-stone-900">
+              <img src="assets/images/Home2/Binchotan White Charcoal.jfif" alt="Binchotan White Charcoal" class="w-full h-full object-cover object-center transition-transform duration-500 group-hover:scale-105" loading="lazy" />
+              <div class="absolute inset-0 bg-gradient-to-t from-black/50 via-transparent to-transparent opacity-60 group-hover:opacity-40 transition-opacity"></div>
+              <span class="absolute top-3 right-3 px-2.5 py-1 text-[10px] font-bold uppercase tracking-wider rounded-lg bg-black/60 backdrop-blur-md text-amber-300 border border-white/10">
+                Equipment
+              </span>
+            </div>
+            <div class="p-6 flex flex-col space-y-2">
+              <h3 class="text-base font-bold text-stone-900 dark:text-stone-100 group-hover:text-[#D45B3A] dark:group-hover:text-amber-400 transition-colors">Binchotan White Charcoal</h3>
+              <p class="text-xs sm:text-sm font-medium text-stone-600 dark:text-stone-300 leading-relaxed">Smokeless Japanese oak charcoal reaching 1000°C for instantaneous infrared meat tataki searing.</p>
+            </div>
           </div>
 
           <div data-tab-content="equipment"
-            class="p-6 rounded-2xl border space-y-4 bg-white border-[#E8DFD3] dark:bg-[#1C1A17] dark:border-[#332C26]">
-            <div
-              class="w-12 h-12 rounded-xl bg-orange-500/15 text-orange-600 dark:text-orange-400 flex items-center justify-center text-xl">
-              🔪</div>
-            <h3 class="text-base font-bold text-stone-900 dark:text-stone-100">Japanese Damascus Knives</h3>
-            <p class="text-sm font-medium text-stone-700 dark:text-stone-300 leading-relaxed">VG-10 67-layer hammered
-              steel blades provided at each station with single-stroke slicing tutorials.</p>
+            class="group rounded-2xl border bg-white border-[#E8DFD3] dark:bg-[#1C1A17] dark:border-[#332C26] overflow-hidden flex flex-col transition-all duration-300 hover:shadow-xl hover:-translate-y-1 hover:border-[#D45B3A]/40 dark:hover:border-amber-500/40">
+            <div class="relative w-full aspect-[16/10] shrink-0 overflow-hidden bg-stone-100 dark:bg-stone-900">
+              <img src="assets/images/Home2/Japanese Damascus Knives.jfif" alt="Japanese Damascus Knives" class="w-full h-full object-cover object-center transition-transform duration-500 group-hover:scale-105" loading="lazy" />
+              <div class="absolute inset-0 bg-gradient-to-t from-black/50 via-transparent to-transparent opacity-60 group-hover:opacity-40 transition-opacity"></div>
+              <span class="absolute top-3 right-3 px-2.5 py-1 text-[10px] font-bold uppercase tracking-wider rounded-lg bg-black/60 backdrop-blur-md text-amber-300 border border-white/10">
+                Equipment
+              </span>
+            </div>
+            <div class="p-6 flex flex-col space-y-2">
+              <h3 class="text-base font-bold text-stone-900 dark:text-stone-100 group-hover:text-[#D45B3A] dark:group-hover:text-amber-400 transition-colors">Japanese Damascus Knives</h3>
+              <p class="text-xs sm:text-sm font-medium text-stone-600 dark:text-stone-300 leading-relaxed">VG-10 67-layer hammered steel blades provided at each station with single-stroke slicing tutorials.</p>
+            </div>
           </div>
 
           <div data-tab-content="equipment"
-            class="p-6 rounded-2xl border space-y-4 bg-white border-[#E8DFD3] dark:bg-[#1C1A17] dark:border-[#332C26]">
-            <div
-              class="w-12 h-12 rounded-xl bg-purple-500/15 text-purple-600 dark:text-purple-400 flex items-center justify-center text-xl">
-              🌡️</div>
-            <h3 class="text-base font-bold text-stone-900 dark:text-stone-100">Sous-Vide Thermal Circulators</h3>
-            <p class="text-sm font-medium text-stone-700 dark:text-stone-300 leading-relaxed">Precision water baths
-              calibrated to 0.1°C for effortless edge-to-edge tender game and poultry.</p>
+            class="group rounded-2xl border bg-white border-[#E8DFD3] dark:bg-[#1C1A17] dark:border-[#332C26] overflow-hidden flex flex-col transition-all duration-300 hover:shadow-xl hover:-translate-y-1 hover:border-[#D45B3A]/40 dark:hover:border-amber-500/40">
+            <div class="relative w-full aspect-[16/10] shrink-0 overflow-hidden bg-stone-100 dark:bg-stone-900">
+              <img src="assets/images/Home2/Sous-Vide Thermal Circulators.jfif" alt="Sous-Vide Thermal Circulators" class="w-full h-full object-cover object-center transition-transform duration-500 group-hover:scale-105" loading="lazy" />
+              <div class="absolute inset-0 bg-gradient-to-t from-black/50 via-transparent to-transparent opacity-60 group-hover:opacity-40 transition-opacity"></div>
+              <span class="absolute top-3 right-3 px-2.5 py-1 text-[10px] font-bold uppercase tracking-wider rounded-lg bg-black/60 backdrop-blur-md text-amber-300 border border-white/10">
+                Equipment
+              </span>
+            </div>
+            <div class="p-6 flex flex-col space-y-2">
+              <h3 class="text-base font-bold text-stone-900 dark:text-stone-100 group-hover:text-[#D45B3A] dark:group-hover:text-amber-400 transition-colors">Sous-Vide Thermal Circulators</h3>
+              <p class="text-xs sm:text-sm font-medium text-stone-600 dark:text-stone-300 leading-relaxed">Precision water baths calibrated to 0.1°C for effortless edge-to-edge tender game and poultry.</p>
+            </div>
           </div>
 
           <!-- Pairing Items -->
           <div data-tab-content="pairing"
-            class="p-6 rounded-2xl border space-y-4 bg-white border-[#E8DFD3] dark:bg-[#1C1A17] dark:border-[#332C26]">
-            <div
-              class="w-12 h-12 rounded-xl bg-purple-500/15 text-purple-600 dark:text-purple-400 flex items-center justify-center text-xl">
-              🍷</div>
-            <h3 class="text-base font-bold text-stone-900 dark:text-stone-100">Tuscan Sangiovese DOCG</h3>
-            <p class="text-sm font-medium text-stone-700 dark:text-stone-300 leading-relaxed">High acidity and delicate
-              tannins to cut through rich egg-yolk tagliatelle and slow-simmered bolognese.</p>
+            class="group rounded-2xl border bg-white border-[#E8DFD3] dark:bg-[#1C1A17] dark:border-[#332C26] overflow-hidden flex flex-col transition-all duration-300 hover:shadow-xl hover:-translate-y-1 hover:border-[#D45B3A]/40 dark:hover:border-amber-500/40">
+            <div class="relative w-full aspect-[16/10] shrink-0 overflow-hidden bg-stone-100 dark:bg-stone-900">
+              <img src="assets/images/Home2/Tuscan Sangiovese.jfif" alt="Tuscan Sangiovese DOCG" class="w-full h-full object-cover object-center transition-transform duration-500 group-hover:scale-105" loading="lazy" />
+              <div class="absolute inset-0 bg-gradient-to-t from-black/50 via-transparent to-transparent opacity-60 group-hover:opacity-40 transition-opacity"></div>
+              <span class="absolute top-3 right-3 px-2.5 py-1 text-[10px] font-bold uppercase tracking-wider rounded-lg bg-black/60 backdrop-blur-md text-amber-300 border border-white/10">
+                Sommelier Pairing
+              </span>
+            </div>
+            <div class="p-6 flex flex-col space-y-2">
+              <h3 class="text-base font-bold text-stone-900 dark:text-stone-100 group-hover:text-[#D45B3A] dark:group-hover:text-amber-400 transition-colors">Tuscan Sangiovese DOCG</h3>
+              <p class="text-xs sm:text-sm font-medium text-stone-600 dark:text-stone-300 leading-relaxed">High acidity and delicate tannins to cut through rich egg-yolk tagliatelle and slow-simmered bolognese.</p>
+            </div>
           </div>
 
           <div data-tab-content="pairing"
-            class="p-6 rounded-2xl border space-y-4 bg-white border-[#E8DFD3] dark:bg-[#1C1A17] dark:border-[#332C26]">
-            <div
-              class="w-12 h-12 rounded-xl bg-amber-500/15 text-amber-600 dark:text-amber-400 flex items-center justify-center text-xl">
-              🍇</div>
-            <h3 class="text-base font-bold text-stone-900 dark:text-stone-100">Off-Dry Mosel Riesling</h3>
-            <p class="text-sm font-medium text-stone-700 dark:text-stone-300 leading-relaxed">Natural residual grape
-              sugars that cool capsicum heat and elevate Kashmiri saffron biryani aromatics.</p>
+            class="group rounded-2xl border bg-white border-[#E8DFD3] dark:bg-[#1C1A17] dark:border-[#332C26] overflow-hidden flex flex-col transition-all duration-300 hover:shadow-xl hover:-translate-y-1 hover:border-[#D45B3A]/40 dark:hover:border-amber-500/40">
+            <div class="relative w-full aspect-[16/10] shrink-0 overflow-hidden bg-stone-100 dark:bg-stone-900">
+              <img src="assets/images/Home2/Off-Dry Mosel Riesling.jfif" alt="Off-Dry Mosel Riesling" class="w-full h-full object-cover object-center transition-transform duration-500 group-hover:scale-105" loading="lazy" />
+              <div class="absolute inset-0 bg-gradient-to-t from-black/50 via-transparent to-transparent opacity-60 group-hover:opacity-40 transition-opacity"></div>
+              <span class="absolute top-3 right-3 px-2.5 py-1 text-[10px] font-bold uppercase tracking-wider rounded-lg bg-black/60 backdrop-blur-md text-amber-300 border border-white/10">
+                Sommelier Pairing
+              </span>
+            </div>
+            <div class="p-6 flex flex-col space-y-2">
+              <h3 class="text-base font-bold text-stone-900 dark:text-stone-100 group-hover:text-[#D45B3A] dark:group-hover:text-amber-400 transition-colors">Off-Dry Mosel Riesling</h3>
+              <p class="text-xs sm:text-sm font-medium text-stone-600 dark:text-stone-300 leading-relaxed">Natural residual grape sugars that cool capsicum heat and elevate Kashmiri saffron biryani aromatics.</p>
+            </div>
           </div>
 
           <div data-tab-content="pairing"
-            class="p-6 rounded-2xl border space-y-4 bg-white border-[#E8DFD3] dark:bg-[#1C1A17] dark:border-[#332C26] center-odd-card">
-            <div
-              class="w-12 h-12 rounded-xl bg-rose-500/15 text-rose-600 dark:text-rose-400 flex items-center justify-center text-xl">
-              🍶</div>
-            <h3 class="text-base font-bold text-stone-900 dark:text-stone-100">Junmai Daiginjo Sake</h3>
-            <p class="text-sm font-medium text-stone-700 dark:text-stone-300 leading-relaxed">Subtle melon aroma and
-              clean minerality to complement torch-seared Wagyu tataki and truffle caviar.</p>
+            class="group rounded-2xl border bg-white border-[#E8DFD3] dark:bg-[#1C1A17] dark:border-[#332C26] center-odd-card overflow-hidden flex flex-col transition-all duration-300 hover:shadow-xl hover:-translate-y-1 hover:border-[#D45B3A]/40 dark:hover:border-amber-500/40">
+            <div class="relative w-full aspect-[16/10] shrink-0 overflow-hidden bg-stone-100 dark:bg-stone-900">
+              <img src="assets/images/Home2/Junmai Daiginjo Sake.jfif" alt="Junmai Daiginjo Sake" class="w-full h-full object-cover object-center transition-transform duration-500 group-hover:scale-105" loading="lazy" />
+              <div class="absolute inset-0 bg-gradient-to-t from-black/50 via-transparent to-transparent opacity-60 group-hover:opacity-40 transition-opacity"></div>
+              <span class="absolute top-3 right-3 px-2.5 py-1 text-[10px] font-bold uppercase tracking-wider rounded-lg bg-black/60 backdrop-blur-md text-amber-300 border border-white/10">
+                Sommelier Pairing
+              </span>
+            </div>
+            <div class="p-6 flex flex-col space-y-2">
+              <h3 class="text-base font-bold text-stone-900 dark:text-stone-100 group-hover:text-[#D45B3A] dark:group-hover:text-amber-400 transition-colors">Junmai Daiginjo Sake</h3>
+              <p class="text-xs sm:text-sm font-medium text-stone-600 dark:text-stone-300 leading-relaxed">Subtle melon aroma and clean minerality to complement torch-seared Wagyu tataki and truffle caviar.</p>
+            </div>
           </div>
         </div>
       </section>

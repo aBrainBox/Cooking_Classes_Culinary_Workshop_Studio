@@ -859,18 +859,41 @@ function initTabs() {
       const targetId = btn.getAttribute('data-tab-btn');
       const group = btn.getAttribute('data-tab-group');
 
-      const groupBtns = document.querySelectorAll(`[data-tab-group="${group}"]`);
-      groupBtns.forEach((b) => b.classList.remove('active-tab', 'bg-[#D45B3A]', 'text-white', 'bg-amber-500', 'text-stone-950'));
-      btn.classList.add('active-tab');
+      if (group) {
+        const groupBtns = document.querySelectorAll(`[data-tab-group="${group}"]`);
+        groupBtns.forEach((b) => b.classList.remove('active-tab', 'bg-[#D45B3A]', 'text-white', 'bg-amber-500', 'text-stone-950'));
+        btn.classList.add('active-tab');
 
-      const groupContents = document.querySelectorAll(`[data-tab-content-group="${group}"]`);
-      groupContents.forEach((content) => {
-        if (content.id === targetId) {
-          content.classList.remove('hidden');
-        } else {
-          content.classList.add('hidden');
+        const groupContents = document.querySelectorAll(`[data-tab-content-group="${group}"]`);
+        groupContents.forEach((content) => {
+          if (content.id === targetId) {
+            content.classList.remove('hidden');
+          } else {
+            content.classList.add('hidden');
+          }
+        });
+      } else {
+        const section = btn.closest('section') || btn.closest('.max-w-7xl');
+        if (section) {
+          const siblingBtns = section.querySelectorAll('[data-tab-btn]');
+          siblingBtns.forEach((b) => {
+            b.classList.remove('active', 'bg-[#D45B3A]', 'text-white', 'border-[#D45B3A]', 'dark:bg-amber-500', 'dark:text-stone-950');
+            b.classList.add('bg-white', 'border-[#E0D5C5]', 'text-stone-700', 'dark:bg-[#181614]', 'dark:border-[#312B26]', 'dark:text-stone-300');
+          });
+          btn.classList.remove('bg-white', 'border-[#E0D5C5]', 'text-stone-700', 'dark:bg-[#181614]', 'dark:border-[#312B26]', 'dark:text-stone-300');
+          btn.classList.add('active', 'bg-[#D45B3A]', 'text-white', 'border-[#D45B3A]', 'dark:bg-amber-500', 'dark:text-stone-950');
+
+          const contents = section.querySelectorAll('[data-tab-content]');
+          contents.forEach((content) => {
+            const cat = content.getAttribute('data-tab-content');
+            if (targetId === 'all' || cat === targetId) {
+              content.classList.remove('hidden');
+            } else {
+              content.classList.add('hidden');
+            }
+          });
         }
-      });
+      }
     });
   });
 }
