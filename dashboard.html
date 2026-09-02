@@ -21,8 +21,8 @@
     })();
   </script>
 
-  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg" />
-  <link rel="apple-touch-icon" href="assets/images/favicon.svg" />
+  <link rel="icon" type="image/png" href="assets/images/logoicon.png" />
+  <link rel="apple-touch-icon" href="assets/images/logoicon.png" />
 
   <style>
     /* Exact responsive breakpoints per instructions */
@@ -66,15 +66,19 @@
     .hover\:bg-\[\#EAE2D5\]:hover {
       background-color: #EAE2D5 !important;
     }
+
     .hover\:bg-red-50:hover {
       background-color: #fef2f2 !important;
     }
+
     html.dark .dark\:hover\:bg-\[\#221E1B\]:hover {
       background-color: #221E1B !important;
     }
+
     html.dark .dark\:hover\:bg-\[\#2A241F\]:hover {
       background-color: #2A241F !important;
     }
+
     html.dark .dark\:hover\:bg-red-950\/20:hover {
       background-color: rgba(69, 10, 10, 0.20) !important;
     }
@@ -101,23 +105,8 @@
 
       <!-- BRAND LOGO -->
       <a href="index.html" class="inline-flex items-center gap-2.5 focus:outline-none text-left">
-        <svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg"
-          class="flex-shrink-0">
-          <rect width="40" height="40" rx="10"
-            class="fill-[#F4ECE1] dark:fill-[#231F1C] stroke-[#E25822] dark:stroke-[#E5A952]" stroke-width="1.5" />
-          <path
-            d="M20 9C20 9 24.5 13.5 24.5 18.5C24.5 22.5 21.5 25 18 25C14.5 25 12 22 12 18.5C12 15 14 12.5 15.5 11C15 13 16 14.5 17.5 14.5C19 14.5 19.5 13 19.5 11C19.5 10 20 9 20 9Z"
-            fill="url(#flame_grad_hdr)" />
-          <path d="M26 29L21 24M21 24L22.5 22.5M21 24L19.5 25.5" class="stroke-[#D45B3A] dark:stroke-[#E5A952]"
-            stroke-width="2" stroke-linecap="round" />
-          <circle cx="28" cy="14" r="2" class="fill-[#E25822] dark:fill-[#FF6B35]" />
-          <defs>
-            <linearGradient id="flame_grad_hdr" x1="12" y1="9" x2="25" y2="25" gradientUnits="userSpaceOnUse">
-              <stop class="stop-color-[#E25822] dark:stop-color-[#FF6B35]" stop-color="#E25822" />
-              <stop offset="1" class="stop-color-[#D45B3A] dark:stop-color-[#E5A952]" stop-color="#D45B3A" />
-            </linearGradient>
-          </defs>
-        </svg>
+        <img src="assets/images/logoicon.png" alt="Culinara Logo" class="object-contain flex-shrink-0"
+          style="height: 65px; width: auto;" />
         <div class="flex flex-col leading-none">
           <span class="text-xl tracking-tight font-semibold text-stone-900 dark:text-white"
             style="font-weight: 580;">Culinara</span>
@@ -394,7 +383,7 @@
               </div>
             </div>
             <button onclick="openBookingModal('class_it_01')"
-              class="w-full py-3.5 text-xs font-bold rounded-xl bg-[#D45B3A] text-white dark:bg-gradient-to-r dark:from-[#FF6B35] dark:to-[#E5A952] dark:text-stone-950 shadow-sm">Book
+              class="w-full py-3.5 text-xs font-bold rounded-xl bg-[#D45B3A] text-white hover:bg-[#B84728] dark:bg-gradient-to-r dark:from-[#FF6B35] dark:to-[#E5A952] dark:hover:from-[#FF5500] dark:hover:to-[#F59E0B] dark:text-stone-950 hover:scale-[1.03] transition-all cursor-pointer shadow-sm">Book
               Session Seat →</button>
           </div>
 
@@ -421,7 +410,7 @@
               </div>
             </div>
             <button onclick="openBookingModal('class_in_02')"
-              class="w-full py-3.5 text-xs font-bold rounded-xl bg-[#D45B3A] text-white dark:bg-gradient-to-r dark:from-[#FF6B35] dark:to-[#E5A952] dark:text-stone-950 shadow-sm">Book
+              class="w-full py-3.5 text-xs font-bold rounded-xl bg-[#D45B3A] text-white hover:bg-[#B84728] dark:bg-gradient-to-r dark:from-[#FF6B35] dark:to-[#E5A952] dark:hover:from-[#FF5500] dark:hover:to-[#F59E0B] dark:text-stone-950 hover:scale-[1.03] transition-all cursor-pointer shadow-sm">Book
               Session Seat →</button>
           </div>
 
@@ -448,7 +437,7 @@
               </div>
             </div>
             <button onclick="openBookingModal('class_bk_03')"
-              class="w-full py-3.5 text-xs font-bold rounded-xl bg-[#D45B3A] text-white dark:bg-gradient-to-r dark:from-[#FF6B35] dark:to-[#E5A952] dark:text-stone-950 shadow-sm">Book
+              class="w-full py-3.5 text-xs font-bold rounded-xl bg-[#D45B3A] text-white hover:bg-[#B84728] dark:bg-gradient-to-r dark:from-[#FF6B35] dark:to-[#E5A952] dark:hover:from-[#FF5500] dark:hover:to-[#F59E0B] dark:text-stone-950 hover:scale-[1.03] transition-all cursor-pointer shadow-sm">Book
               Session Seat →</button>
           </div>
 
@@ -475,7 +464,7 @@
               </div>
             </div>
             <button onclick="openBookingModal('class_fr_04')"
-              class="w-full py-3.5 text-xs font-bold rounded-xl bg-[#D45B3A] text-white dark:bg-gradient-to-r dark:from-[#FF6B35] dark:to-[#E5A952] dark:text-stone-950 shadow-sm">Book
+              class="w-full py-3.5 text-xs font-bold rounded-xl bg-[#D45B3A] text-white hover:bg-[#B84728] dark:bg-gradient-to-r dark:from-[#FF6B35] dark:to-[#E5A952] dark:hover:from-[#FF5500] dark:hover:to-[#F59E0B] dark:text-stone-950 hover:scale-[1.03] transition-all cursor-pointer shadow-sm">Book
               Session Seat →</button>
           </div>
 
@@ -629,38 +618,47 @@
 
         <div class="card-grid-3">
           <div
-            class="p-6 rounded-2xl border bg-white border-[#E8DFD3] dark:bg-[#181614] dark:border-[#362E27] space-y-3">
-            <span class="text-[10px] font-bold uppercase tracking-wider text-[#D45B3A] dark:text-amber-400">Italian •
-              Intermediate</span>
-            <h3 class="text-base font-bold text-stone-900 dark:text-stone-100">Tagliatelle al Tartufo</h3>
-            <p class="text-xs text-stone-500 dark:text-stone-400">Chef Marco Bellini • 57% Egg Yolk Hydration ratio for
-              silky ribbons.</p>
+            class="p-6 rounded-2xl border bg-white border-[#E8DFD3] dark:bg-[#181614] dark:border-[#362E27] flex flex-col justify-between h-full space-y-4">
+            <div class="flex-1 space-y-2">
+              <span class="text-[10px] font-bold uppercase tracking-wider text-[#D45B3A] dark:text-amber-400">Italian •
+                Intermediate</span>
+              <h3 class="text-base font-bold text-stone-900 dark:text-stone-100">Tagliatelle al Tartufo (Truffle
+                Pasta)</h3>
+              <p class="text-xs text-stone-500 dark:text-stone-400">Chef Marco Bellini • 57% Egg Yolk Hydration ratio
+                for
+                silky ribbons.</p>
+            </div>
             <button onclick="openRecipeModal()"
-              class="w-full py-2 text-xs font-semibold rounded-lg bg-[#FAF4ED] text-[#D45B3A] dark:bg-amber-500/10 dark:text-amber-400 border border-[#E8DFC8] dark:border-amber-500/30">View
+              class="w-full py-2 text-xs font-semibold rounded-lg bg-[#FAF4ED] text-[#D45B3A] dark:bg-amber-500/10 dark:text-amber-400 border border-[#E8DFC8] dark:border-amber-500/30 hover:bg-[#D45B3A] hover:text-white dark:hover:bg-amber-400 dark:hover:text-stone-950 hover:scale-[1.02] transition-all cursor-pointer">View
               Technique Sheet</button>
           </div>
 
           <div
-            class="p-6 rounded-2xl border bg-white border-[#E8DFD3] dark:bg-[#181614] dark:border-[#362E27] space-y-3">
-            <span class="text-[10px] font-bold uppercase tracking-wider text-[#D45B3A] dark:text-amber-400">Baking • All
-              Levels</span>
-            <h3 class="text-base font-bold text-stone-900 dark:text-stone-100">Wild Yeast Levain & Croissants</h3>
-            <p class="text-xs text-stone-500 dark:text-stone-400">Chef Julien Laurent • 84% Butter block cold lock-in
-              folds.</p>
+            class="p-6 rounded-2xl border bg-white border-[#E8DFD3] dark:bg-[#181614] dark:border-[#362E27] flex flex-col justify-between h-full space-y-4">
+            <div class="flex-1 space-y-2">
+              <span class="text-[10px] font-bold uppercase tracking-wider text-[#D45B3A] dark:text-amber-400">Baking •
+                All
+                Levels</span>
+              <h3 class="text-base font-bold text-stone-900 dark:text-stone-100">The Wild Yeast Levain & Croissants</h3>
+              <p class="text-xs text-stone-500 dark:text-stone-400">Chef Julien Laurent • 84% Butter block cold lock-in
+                folds.</p>
+            </div>
             <button onclick="openRecipeModal()"
-              class="w-full py-2 text-xs font-semibold rounded-lg bg-[#FAF4ED] text-[#D45B3A] dark:bg-amber-500/10 dark:text-amber-400 border border-[#E8DFC8] dark:border-amber-500/30">View
+              class="w-full py-2 text-xs font-semibold rounded-lg bg-[#FAF4ED] text-[#D45B3A] dark:bg-amber-500/10 dark:text-amber-400 border border-[#E8DFC8] dark:border-amber-500/30 hover:bg-[#D45B3A] hover:text-white dark:hover:bg-amber-400 dark:hover:text-stone-950 hover:scale-[1.02] transition-all cursor-pointer">View
               Technique Sheet</button>
           </div>
 
           <div
-            class="p-6 rounded-2xl border bg-white border-[#E8DFD3] dark:bg-[#181614] dark:border-[#362E27] space-y-3">
-            <span class="text-[10px] font-bold uppercase tracking-wider text-[#D45B3A] dark:text-amber-400">French •
-              Advanced</span>
-            <h3 class="text-base font-bold text-stone-900 dark:text-stone-100">Bordeaux Demi-Glace Reduction</h3>
-            <p class="text-xs text-stone-500 dark:text-stone-400">Chef Julien Laurent • Roasted veal bone marrow slow
-              reduction.</p>
+            class="p-6 rounded-2xl border bg-white border-[#E8DFD3] dark:bg-[#181614] dark:border-[#362E27] flex flex-col justify-between h-full space-y-4">
+            <div class="flex-1 space-y-2">
+              <span class="text-[10px] font-bold uppercase tracking-wider text-[#D45B3A] dark:text-amber-400">French •
+                Advanced</span>
+              <h3 class="text-base font-bold text-stone-900 dark:text-stone-100">Bordeaux Demi-Glace Reduction</h3>
+              <p class="text-xs text-stone-500 dark:text-stone-400">Chef Julien Laurent • Roasted veal bone marrow slow
+                reduction.</p>
+            </div>
             <button onclick="openRecipeModal()"
-              class="w-full py-2 text-xs font-semibold rounded-lg bg-[#FAF4ED] text-[#D45B3A] dark:bg-amber-500/10 dark:text-amber-400 border border-[#E8DFC8] dark:border-amber-500/30">View
+              class="w-full py-2 text-xs font-semibold rounded-lg bg-[#FAF4ED] text-[#D45B3A] dark:bg-amber-500/10 dark:text-amber-400 border border-[#E8DFC8] dark:border-amber-500/30 hover:bg-[#D45B3A] hover:text-white dark:hover:bg-amber-400 dark:hover:text-stone-950 hover:scale-[1.02] transition-all cursor-pointer">View
               Technique Sheet</button>
           </div>
         </div>

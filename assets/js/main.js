@@ -254,7 +254,7 @@ function initTheme() {
       const next = current === 'dark' ? 'light' : 'dark';
       applyTheme(next);
       localStorage.setItem('culinara_theme', next);
-      showToast(`Switched to ${next === 'dark' ? 'Chef’s Table Dark & Moody' : 'Warm Home Kitchen Light'} theme`, 'info');
+      showToast(`Switched to ${next === 'dark' ? 'Dark' : 'Light'} Mode`, 'info');
     });
   });
 }
@@ -407,8 +407,11 @@ function showToast(message, type = 'success') {
     document.body.appendChild(toastContainer);
   }
 
+  // Clear previous toasts so only 1 single toast notification is displayed at a time
+  toastContainer.innerHTML = '';
+
   const isDark = document.documentElement.classList.contains('dark');
-  const id = 'toast_' + Date.now() + Math.random().toString(36).substring(2, 5);
+  const id = 'toast_' + Date.now();
 
   let iconSvg = '';
   if (type === 'success') {
@@ -436,7 +439,7 @@ function showToast(message, type = 'success') {
   setTimeout(() => {
     toastCard.classList.add('opacity-0', 'translate-y-2');
     setTimeout(() => toastCard.remove(), 300);
-  }, 4000);
+  }, 2500);
 }
 
 /* ==========================================================================

@@ -804,29 +804,34 @@ html.dark .dark\:stroke-\[\#E5A952\] {
 .card-grid-3 {
   display: flex !important;
   flex-wrap: wrap !important;
+  align-items: stretch !important;
   justify-content: center !important;
   gap: 1.5rem !important;
   width: 100% !important;
 }
 
-.card-grid-3>* {
+.card-grid-3 > * {
   width: 100% !important;
+  display: flex !important;
+  flex-direction: column !important;
+  justify-content: space-between !important;
+  align-self: stretch !important;
   box-sizing: border-box !important;
 }
 
 @media (min-width: 640px) and (max-width: 1023px) {
-  .card-grid-3>* {
+  .card-grid-3 > * {
     width: calc(50% - 0.75rem) !important;
     max-width: calc(50% - 0.75rem) !important;
-    flex: 0 0 calc(50% - 0.75rem) !important;
+    flex: 1 1 calc(50% - 0.75rem) !important;
   }
 }
 
 @media (min-width: 1024px) {
-  .card-grid-3>* {
+  .card-grid-3 > * {
     width: calc(33.333% - 1rem) !important;
     max-width: calc(33.333% - 1rem) !important;
-    flex: 0 0 calc(33.333% - 1rem) !important;
+    flex: 1 1 calc(33.333% - 1rem) !important;
   }
 }
 
@@ -837,4 +842,209 @@ html.dark .dark\:stroke-\[\#E5A952\] {
 
 .hover\:bg-red-50:hover {
   background-color: #fef2f2 !important;
+}
+
+/* ==========================================================================
+   100% UNIVERSAL BULLETPROOF HOVER EFFECTS FOR ALL BUTTONS IN ANY MODE
+   ========================================================================== */
+
+/* 1. Global Interactive Element Baseline Transition */
+button,
+a,
+input[type="submit"],
+input[type="button"],
+input[type="reset"],
+select,
+[role="button"] {
+  transition: all 0.25s cubic-bezier(0.34, 1.56, 0.64, 1) !important;
+  cursor: pointer !important;
+}
+
+/* 2. UNIVERSAL BUTTON HOVER (LIGHT MODE) */
+html:not(.dark) button:hover,
+html:not(.dark) a.btn:hover,
+html:not(.dark) [role="button"]:hover,
+html:not(.dark) button[onclick]:hover {
+  transform: translateY(-2px) scale(1.03) !important;
+  box-shadow: 0 8px 20px -2px rgba(212, 91, 58, 0.45), 0 0 0 2px rgba(212, 91, 58, 0.2) !important;
+  filter: brightness(1.12) !important;
+}
+
+/* Primary Orange Buttons ("Book Workstation", "Book Workshop", etc.) - LIGHT MODE */
+html:not(.dark) button.bg-\[\#D45B3A\]:hover,
+html:not(.dark) a.bg-\[\#D45B3A\]:hover,
+html:not(.dark) [class*="bg-\[\#D45B3A\]"]:hover,
+html:not(.dark) button[onclick*="openBookingModal"]:hover {
+  background-color: #B84728 !important;
+  background-image: linear-gradient(135deg, #B84728 0%, #D45B3A 100%) !important;
+  color: #ffffff !important;
+}
+
+/* 3. UNIVERSAL BUTTON HOVER (DARK MODE) */
+html.dark button:hover,
+html.dark a.btn:hover,
+html.dark [role="button"]:hover,
+html.dark button[onclick]:hover {
+  transform: translateY(-2px) scale(1.03) !important;
+  box-shadow: 0 10px 24px -2px rgba(255, 107, 53, 0.6), 0 0 16px 2px rgba(251, 191, 36, 0.4) !important;
+  filter: brightness(1.18) !important;
+}
+
+/* Primary Orange/Amber Buttons ("Book Workstation", "Book Workshop", etc.) - DARK MODE */
+html.dark button.dark\:bg-\[\#FF6B35\]:hover,
+html.dark button[class*="dark\:bg-\[\#FF6B35\]"]:hover,
+html.dark [class*="dark\:bg-gradient"]:hover,
+html.dark [class*="from-"]:hover,
+html.dark button[onclick*="openBookingModal"]:hover {
+  background-color: #FF5500 !important;
+  background-image: linear-gradient(135deg, #FF5500 0%, #F59E0B 100%) !important;
+  color: #000000 !important;
+}
+
+/* 4. SECONDARY & OUTLINE BUTTONS (Explore Cuisine Tracks, Login, Dash, Select Pass, Filters) */
+html:not(.dark) button.border:hover,
+html:not(.dark) a.border:hover,
+html:not(.dark) [class*="border-\[\#DFD4C5\]"]:hover,
+html:not(.dark) [class*="border-\[\#D45B3A\]"]:hover {
+  transform: translateY(-2px) scale(1.025) !important;
+  background-color: #F2E8DA !important;
+  border-color: #D45B3A !important;
+  color: #C2410C !important;
+  box-shadow: 0 8px 20px -4px rgba(212, 91, 58, 0.25) !important;
+}
+
+html.dark button.border:hover,
+html.dark a.border:hover,
+html.dark [class*="dark\:border-"]:hover,
+html.dark [class*="dark\:bg-\[\#221E1B\]"]:hover {
+  transform: translateY(-2px) scale(1.025) !important;
+  background-color: #2C251F !important;
+  border-color: #FBBF24 !important;
+  color: #FBBF24 !important;
+  box-shadow: 0 8px 24px -4px rgba(0, 0, 0, 0.6), 0 0 16px 2px rgba(245, 158, 11, 0.35) !important;
+}
+
+/* 5. HEADER CONTROL BUTTONS (Theme Toggle, RTL Toggle, Mobile Hamburger) */
+#theme-toggle-btn:hover,
+#header-theme-toggle-btn:hover,
+#header-rtl-toggle-btn:hover,
+#mobile-hamburger-toggle-btn:hover,
+#sidebar-close-btn:hover,
+#sidebar-open-btn:hover {
+  transform: scale(1.1) rotate(4deg) !important;
+}
+
+html:not(.dark) #theme-toggle-btn:hover,
+html:not(.dark) #header-theme-toggle-btn:hover,
+html:not(.dark) #header-rtl-toggle-btn:hover,
+html:not(.dark) #mobile-hamburger-toggle-btn:hover,
+html:not(.dark) #sidebar-close-btn:hover,
+html:not(.dark) #sidebar-open-btn:hover {
+  background-color: #F2E8DA !important;
+  border-color: #D45B3A !important;
+  color: #C2410C !important;
+  box-shadow: 0 6px 16px rgba(212, 91, 58, 0.3) !important;
+}
+
+html.dark #theme-toggle-btn:hover,
+html.dark #header-theme-toggle-btn:hover,
+html.dark #header-rtl-toggle-btn:hover,
+html.dark #mobile-hamburger-toggle-btn:hover,
+html.dark #sidebar-close-btn:hover,
+html.dark #sidebar-open-btn:hover {
+  background-color: #2E2721 !important;
+  border-color: #FBBF24 !important;
+  color: #FBBF24 !important;
+  box-shadow: 0 6px 20px rgba(245, 158, 11, 0.4) !important;
+}
+
+/* 6. CARDS & CONTAINER LIFT ON HOVER */
+.group:hover,
+article:hover {
+  transform: translateY(-6px) scale(1.015) !important;
+}
+
+html:not(.dark) .group:hover,
+html:not(.dark) article:hover {
+  box-shadow: 0 20px 40px -10px rgba(44, 39, 35, 0.16) !important;
+  border-color: #D45B3A !important;
+}
+
+html.dark .group:hover,
+html.dark article:hover {
+  box-shadow: 0 24px 48px -10px rgba(0, 0, 0, 0.85), 0 0 24px 2px rgba(245, 158, 11, 0.25) !important;
+  border-color: #FBBF24 !important;
+}
+
+/* Card Image Zoom */
+.group:hover img,
+article:hover img {
+  transform: scale(1.07) !important;
+  transition: transform 0.4s cubic-bezier(0.25, 1, 0.5, 1) !important;
+}
+
+/* 7. Footer Links Hover Effect */
+footer a:hover {
+  transition: all 0.2s ease !important;
+}
+
+html:not(.dark) footer a:hover {
+  color: #D45B3A !important;
+}
+
+html.dark footer a:hover {
+  color: #FBBF24 !important;
+}
+
+footer ul a:hover {
+  display: inline-block !important;
+  transform: translateX(4px) !important;
+}
+
+/* 8. Input Fields Focus/Hover Glow */
+input:hover, textarea:hover, select:hover {
+  border-color: #D45B3A !important;
+}
+
+html.dark input:hover, html.dark textarea:hover, html.dark select:hover {
+  border-color: #FBBF24 !important;
+}
+
+input:focus, textarea:focus, select:focus {
+  outline: none !important;
+  box-shadow: 0 0 0 3px rgba(212, 91, 58, 0.25) !important;
+}
+
+html.dark input:focus, html.dark textarea:focus, html.dark select:focus {
+  outline: none !important;
+  box-shadow: 0 0 0 3px rgba(245, 158, 11, 0.35) !important;
+}
+
+/* 9. STRICT UNIFORM EQUAL HEIGHT CARDS & BOTTOM BUTTON ALIGNMENT FOR ALL CARD GRIDS */
+.card-grid-3,
+.grid {
+  align-items: stretch !important;
+}
+
+.card-grid-3 > *,
+.grid > div,
+.grid > article,
+.class-card {
+  display: flex !important;
+  flex-direction: column !important;
+  justify-content: space-between !important;
+  align-self: stretch !important;
+  height: 100% !important;
+  box-sizing: border-box !important;
+}
+
+.card-grid-3 > * > button,
+.card-grid-3 > * > a,
+.grid > div > button:last-child,
+.grid > div > a:last-child,
+.grid > article > button:last-child,
+.grid > article > a:last-child,
+.class-card > button:last-child,
+.class-card > a:last-child {
+  margin-top: auto !important;
 }
